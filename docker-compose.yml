@@ -1,0 +1,9 @@
+
+services:
+  amazon-app:
+    build: .
+    image: amazon-clone
+    container_name: amazon-container
+    ports:
+      - "8080:80"
+    restart: unless-stopped
